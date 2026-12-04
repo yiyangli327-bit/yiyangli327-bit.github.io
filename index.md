@@ -7,7 +7,7 @@ title: Home
 
 **Urban Researcher** · Urban Planning and Design · Spatial Analysis
 
-[Google Scholar](#) · [ORCID](#) · [ResearchGate](#) · [CV](cv/)
+[Google Scholar](https://scholar.google.com.hk/citations?user=czuWfgcAAAAJ&hl=zh-CN) · [ORCID](https://orcid.org/0000-0002-7507-2610) · [ResearchGate](https://www.researchgate.net/profile/Yiyang-Li-64?ev=hdr_xprf) · [CV](cv/)
 
 ## About
 
@@ -23,12 +23,8 @@ I am currently a PhD candidate in Urban Planning and Design at City University o
 - Spatial accessibility and urban service provision
 - GIS, spatial statistics, and machine learning
 
-## Selected publications
-
-A selected list of peer-reviewed publications is available on the [Publications]({{ '/publications/' | relative_url }}) page.
 
 ## Contact
 
-Email: **your.email@institution.edu**
+Email: **U22092120108@cityu.edu.mo**
 
-Location: **City, Country**
