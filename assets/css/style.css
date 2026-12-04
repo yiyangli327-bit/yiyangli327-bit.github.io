@@ -3,7 +3,7 @@
   --muted: #667085;
   --line: #e5e7eb;
   --link: #2457a7;
-  --width: 620px;
+  --width: 720px;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
