@@ -29,12 +29,3 @@ I am currently a PhD candidate in Urban Planning and Design at City University o
 Email: **U22092120108@cityu.edu.mo**
 
 
-/* About section typography */
-#about p {
-  font-size: 17px;
-  line-height: 1.9;
-  text-align: justify;
-  text-justify: inter-word;
-}
-
-
