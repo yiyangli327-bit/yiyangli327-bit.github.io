@@ -38,3 +38,16 @@ strong { font-weight: 650; }
   nav { gap: 14px; }
   .content { padding-top: 38px; }
 }
+/* Profile photo beside name */
+.name-with-photo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.name-with-photo img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+}
