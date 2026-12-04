@@ -8,8 +8,8 @@ permalink: /publications/
 
 ## Peer-reviewed journal articles
 
-1. **[Full author list]. (Year). Article title. *Journal Name*.**  
-   DOI: [https://doi.org/xxxxx](https://doi.org/xxxxx)
+1. **Li, Y., Wei, Y., Zhang, W., Liu, J., & Xiao, Z. (2026). Unveiling driving factors of takeaway consumption: A geographically weighted XGBoost (GW-XGBoost) framework. Journal of Urban Mobility, 10, 100308.**  
+   DOI: https://doi.org/10.1016/j.urbmob.2026.100308
 
 2. **[Full author list]. (Year). Article title. *Journal Name*.**  
    DOI: [https://doi.org/xxxxx](https://doi.org/xxxxx)
