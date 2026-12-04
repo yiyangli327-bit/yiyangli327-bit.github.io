@@ -28,7 +28,13 @@ nav a { color: #475467; font-size: 14px; }
 h1 { font-size: clamp(30px, 5vw, 40px); line-height: 1.2; letter-spacing: -.035em; margin: 0 0 12px; }
 h2 { font-size: 21px; margin: 42px 0 12px; letter-spacing: -.02em; }
 h3 { font-size: 17px; margin: 26px 0 8px; }
-p { margin: 12px 0 18px; }
+p {
+  margin: 12px 0 18px;
+  font-size: 17px;
+  line-height: 1.9;
+  text-align: justify;
+  text-justify: inter-word;
+}
 ul, ol { padding-left: 24px; }
 li { margin: 7px 0; }
 strong { font-weight: 650; }
@@ -37,10 +43,4 @@ strong { font-weight: 650; }
   .header-inner { align-items: flex-start; flex-direction: column; padding: 18px 0; gap: 10px; }
   nav { gap: 14px; }
   .content { padding-top: 38px; }
-}
-h2#about + p {
-  font-size: 17px;
-  line-height: 1.9;
-  text-align: justify;
-  text-justify: inter-word;
 }
