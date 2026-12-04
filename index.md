@@ -3,7 +3,10 @@ layout: default
 title: Home
 ---
 
-# 李祎杨 Yiyang Li
+<h1 class="name-with-photo">
+  <img src="/assets/images/profile.jpg" alt="Yiyang Li">
+  李祎杨 Yiyang Li
+</h1>
 
 **Urban Planning and Design** · Urban Planning and Design · Spatial Analysis
 
