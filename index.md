@@ -3,7 +3,7 @@ layout: default
 title: Home
 ---
 
-# Your Name
+# 李祎杨 Yiyang Li
 
 **Urban Researcher** · Urban Planning and Design · Spatial Analysis
 
@@ -11,9 +11,9 @@ title: Home
 
 ## About
 
-I am an urban researcher interested in the spatial implications of digital platforms, instant delivery, and emerging forms of urban consumption. My research examines the relationships between digital economic activities, population distribution, service provision, and urban spatial organization.
+I am a researcher in urban planning and design interested in the spatial implications of digital platforms and emerging forms of urban consumption. My research focuses on instant delivery, digital retail, population distribution, and the spatial organization of urban services. I use spatial analysis, GIS, and machine learning to investigate how digital economic activities interact with urban and regional spatial structures.
 
-I received my PhD in Urban Planning and Design from **[Institution]**. I am currently **[current position / affiliation]**.
+I am currently a PhD candidate in Urban Planning and Design at City University of Macau.
 
 ## Research interests
 
