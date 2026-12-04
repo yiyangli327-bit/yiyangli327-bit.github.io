@@ -8,7 +8,7 @@ title: Home
   李祎杨 Yiyang Li
 </h1>
 
-**Urban Planning and Design** · Urban Planning and Design · Spatial Analysis
+**Urban Planning and Design** · Digital Platforms · Spatial Analysis
 
 [Google Scholar](https://scholar.google.com.hk/citations?user=czuWfgcAAAAJ&hl=zh-CN) · [ORCID](https://orcid.org/0000-0002-7507-2610) · [ResearchGate](https://www.researchgate.net/profile/Yiyang-Li-64?ev=hdr_xprf) · [CV](cv/)
 
