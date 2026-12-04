@@ -4,7 +4,7 @@ title: Home
 ---
 
 <h1 class="name-with-photo">
-  <img src="/assets/images/profile.jpg" alt="Yiyang Li">
+  <img src="/assets/images/profile.jpg">
   李祎杨 Yiyang Li
 </h1>
 
