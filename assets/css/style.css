@@ -38,8 +38,6 @@ strong { font-weight: 650; }
   nav { gap: 14px; }
   .content { padding-top: 38px; }
 }
-
-/* About section typography */
 h2#about + p {
   font-size: 17px;
   line-height: 1.9;
